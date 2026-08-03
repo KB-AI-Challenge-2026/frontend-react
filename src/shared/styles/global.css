@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'KBFG Text';
+  src: url('/fonts/KBFGText-Light.otf') format('opentype');
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'KBFG Text';
+  src: url('/fonts/KBFGText-Medium.otf') format('opentype');
+  font-weight: 500 800;
+  font-display: swap;
+}
+
+:root {
+  font-family: 'KBFG Text', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  color: #24211d;
+  background: #f4f5f7;
+  font-synthesis: none;
+  --kb-yellow: #ffbd00;
+  --kb-yellow-soft: #fff4c7;
+  --kb-brown: #5b5145;
+  --ink: #24211d;
+  --muted: #6f6b66;
+  --line: #dedfe2;
+  --surface: #ffffff;
+  --surface-soft: #f8f9fa;
+  --danger: #c13b32;
+  --success: #317253;
+  --focus: #2563eb;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--focus) 65%, transparent);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
